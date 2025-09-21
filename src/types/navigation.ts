@@ -1,0 +1,15 @@
+export type PageKey =
+  | "overview"
+  | "orders"
+  | "ecommerce"
+  | "projects"
+  | "courses"
+  | "account"
+  | "corporate"
+  | "blog"
+  | "social"
+  | "user-overview"
+  | "user-projects"
+  | "campaigns"
+  | "documents"
+  | "followers";
